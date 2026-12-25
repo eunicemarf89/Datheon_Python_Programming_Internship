@@ -1,0 +1,56 @@
+{
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon"
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We operate Monday through Friday from 9:00 AM to 6:00 PM IST.",
+      "keywords": [
+        "hours",
+        "open",
+        "opening",
+        "time"
+      ]
+    },
+    {
+      "question": "How do I submit my internship project?",
+      "answer": "You can submit your public GitHub repository link through your Student Workspace.",
+      "keywords": [
+        "submit",
+        "submission",
+        "repository",
+        "github"
+      ]
+    },
+    {
+      "question": "When will I receive my certificate?",
+      "answer": "Certificates are reviewed and issued within 3-5 business days after your code review.",
+      "keywords": [
+        "certificate",
+        "certificates"
+      ]
+    },
+    {
+      "question": "What can you help with?",
+      "answer": "Ask me about hours, project submission, certificates or the internship tasks.",
+      "keywords": [
+        "help",
+        "options"
+      ]
+    },
+    {
+      "question": "How many tasks must I complete?",
+      "answer": "At least 2 or 3 of the 4 tasks.",
+      "keywords": [
+        "tasks",
+        "task",
+        "many"
+      ]
+    }
+  ]
+}

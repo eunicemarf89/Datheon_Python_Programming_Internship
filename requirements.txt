@@ -1,0 +1,2 @@
+# Optional: live stock prices. Everything else uses the standard library.
+yfinance
