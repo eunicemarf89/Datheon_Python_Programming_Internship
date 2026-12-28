@@ -10,7 +10,7 @@
 | 4 | Rule-based FAQ chatbot | `python task4_chatbot/chatbot.py` |
 
 ## Setup
-Needs Python 3.8 or newer. No installation is required. For live stock
+Needs Python 3.0 or newer. No installation is required. For live stock
 prices (optional): `pip install -r requirements.txt`. Without it, the
 tracker asks you to type the current price.
 
